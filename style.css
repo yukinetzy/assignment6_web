@@ -1,0 +1,66 @@
+body {
+    background-color: #1a001f;
+    color: #e6e0ff;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+
+button {
+    background-color: #5a189a;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #7b2cbf;
+}
+
+#styleBox {
+    border: 2px solid #7b2cbf;
+    padding: 10px;
+    border-radius: 8px;
+    width: 60%;
+    margin: 10px auto;
+    background-color: #2d004d;
+}
+
+#mouseBox {
+    width: 200px;
+    height: 100px;
+    background-color: #4a148c;
+    color: white;
+    line-height: 100px;
+    margin: 10px auto;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+#todo {
+    border: 2px solid #7b2cbf;
+    padding: 15px;
+    border-radius: 10px;
+    width: 60%;
+    margin: 0 auto;
+    background-color: #2a004d;
+}
+
+#taskList li {
+    background-color: #4b006e;
+    margin: 5px;
+    padding: 5px;
+    border-radius: 5px;
+    list-style: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#taskList li.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
